@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mon Salon — Beauté • Style • Confiance</title>
+  <meta name="description" content="Salon de coiffure & barbier. Coupes modernes, soins capillaires, rasages traditionnels. Réservez votre rendez‑vous en ligne." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="projet formation.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#accueil" class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <span>MON SALON</span>
+      </a>
+      <nav class="menu" aria-label="Navigation principale">
+        <a href="#services">Coiffeur</a>
+        <a href="#services">Barbier</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#temoignages">Témoignages</a>
+        <a href="#rendezvous" class="btn cta">Prendre rendez‑vous</a>
+      </nav>
+      <button class="btn mobile-toggle" id="mobileBtn" aria-expanded="false" aria-controls="mobileMenu">Menu</button>
+    </div>
+    <nav id="mobileMenu" class="menu" style="display:none; padding:0 20px 14px">
+      <a href="#services">Coiffeur</a>
+      <a href="#services">Barbier</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#temoignages">Témoignages</a>
+      <a href="#rendezvous" class="btn cta" style="width:100%; justify-content:center">Prendre rendez‑vous</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="accueil" class="hero">
+    <div>
+      <div class="tag">Beauté • Style • Confiance</div>
+      <h1>Votre style, notre passion</h1>
+      <p>Découvrez nos services professionnels de <strong>coiffure</strong> et de <strong>barbier</strong>. Coupes modernes, coiffures classiques, rasages traditionnels et soins capillaires personnalisés.</p>
+      <div style="display:flex; gap:10px; margin-top:16px">
+        <a class="btn cta" href="#rendezvous">Prendre rendez‑vous</a>
+        <a class="btn" href="#galerie" style="background:rgba(255,255,255,.06)">Voir la galerie</a>
+      </div>
+      <div class="hero-card" style="margin-top:18px">
+        <strong>Horaires</strong>
+        <div class="meta">Lun–Sam: 09:00–19:00 • Dim: fermé</div>
+      </div>
+    </div>
+    <figure class="hero-media">
+      <img src="images/interieur-du-salon-coiffure-latino_23-2150555185.avif" alt="Salon de coiffure moderne" />
+      <figcaption class="badge">Équipe experte • Ambiance conviviale</figcaption>
+    </figure>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="section-title">
+      <h2>Nos services</h2>
+      <p>Coiffeur • Barbier • Soins</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="Images/Coiffure moderne dans un salon élégant.png" alt="Coiffeur au travail" />
+        <div class="card-body">
+          <h3>Coiffeur — Carlos M.</h3>
+          <p class="meta">Coupes modernes, coiffures classiques et soins capillaires personnalisés.</p>
+          <div style="margin-top:10px"><a class="btn" href="#rendezvous">Réserver</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="images/téléchargement.jpg" alt="Barbier rasage traditionnel" />
+        <div class="card-body">
+          <h3>Barbier — Daniel B.</h3>
+          <p class="meta">Rasages traditionnels, tailles de barbe précises et soins visage pour homme.</p>
+          <div style="margin-top:10px"><a class="btn" href="#rendezvous">Réserver</a></div>
+        </div>
+      </article>
+      <article class="card">
+        <img src="Images/ChatGPT Image 26 août 2025, 16_48_46.png" alt="Soins capillaires" />
+        <div class="card-body">
+          <h3>Soins — Maria G.</h3>
+          <p class="meta">Soins revitalisants, massage du cuir chevelu et traitements capillaires.</p>
+          <div style="margin-top:10px"><a class="btn" href="#rendezvous">Réserver</a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Galerie -->
+  <section id="galerie">
+    <div class="section-title">
+      <h2>Galerie</h2>
+      <p>Un aperçu de notre savoir‑faire</p>
+    </div>
+    <div class="gallery">
+      <a href="#"><img src="Images/ChatGPT Image 26 août 2025, 16_53_43.png" alt="Salon 1"></a>
+      <a href="#"><img src="Images/ChatGPT Image 26 août 2025, 16_58_29.png" alt="Salon 2"></a>
+      <a href="#"><img src="Images/ChatGPT Image 26 août 2025, 16_58_33.png" alt="Salon 3"></a>
+      <a href="#"><img src="Images/coiffure.jpg" alt="Salon 4"></a>
+      <a href="#"><img src="Images/téléchargement (1).jpeg" alt="Salon 5"></a>
+      <a href="#"><img src="Images/téléchargement.jpeg" alt="Salon 6"></a>
+    </div>
+  </section>
+
+  <!-- Témoignages -->
+  <section id="temoignages">
+    <div class="section-title">
+      <h2>Témoignages</h2>
+      <p>Ce que disent nos clients</p>
+    </div>
+    <div class="grid grid-3">
+      <blockquote class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>Service exceptionnel ! Très satisfait de ma coupe et de l'ambiance du salon.</p>
+        <cite class="meta">— Robert M.</cite>
+      </blockquote>
+      <blockquote class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>Personnel professionnel et à l'écoute. Je recommande fortement.</p>
+        <cite class="meta">— Nikol D.</cite>
+      </blockquote>
+      <blockquote class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>Le meilleur barbier du quartier ! Accueil chaleureux et travail de qualité.</p>
+        <cite class="meta">— Mauro S.</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Rendez-vous -->
+  <section id="rendezvous">
+    <div class="section-title">
+      <h2>Prendre rendez‑vous</h2>
+      <p>Réponse sous 24h ouvrées</p>
+    </div>
+    <div class="booking">
+      <form class="form" onsubmit="event.preventDefault(); alert('Merci ! Nous vous contacterons pour confirmer votre rendez‑vous.'); this.reset();">
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px">
+          <input required placeholder="Prénom et nom" />
+          <input required type="tel" placeholder="Téléphone" />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px">
+          <input required type="email" placeholder="Email" />
+          <select required>
+            <option value="" disabled selected>Choisir un service</option>
+            <option>Coupe</option>
+            <option>Barbe</option>
+            <option>Coupe + Barbe</option>
+            <option>Soins</option>
+          </select>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px">
+          <input type="date" />
+          <input type="time" />
+        </div>
+        <textarea placeholder="Message / précisions (optionnel)"></textarea>
+        <button class="btn cta" type="submit">Envoyer la demande</button>
+      </form>
+      <div class="hero-card">
+        <h3>Infos & Contact</h3>
+        <p class="meta">12 Rue de la Beauté, 75000 Paris</p>
+        <p class="meta">Tél : 01 23 45 67 89 • hello@monsalon.fr</p>
+        <div style="height:220px; border-radius:14px; overflow:hidden; margin-top:10px">
+          <iframe title="Plan" width="100%" height="100%" style="border:0; filter:grayscale(20%)" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=2.331,48.856,2.352,48.866&layer=mapnik">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Mon Salon. Tous droits réservés.
+  </footer>
+
+  <!-- Cookie banner -->
+  <div class="cookie" id="cookie">
+    <div class="cookie-inner">
+      <p>
+        Ce site utilise des cookies pour améliorer votre expérience. 
+        <a href="#" style="text-decoration:underline">En savoir plus</a>.
+      </p>
+      <div class="actions">
+        <button class="btn" id="cookieDecline">Refuser</button>
+        <button class="btn cta" id="cookieAccept">Accepter</button>
+      </div>
+    </div>
+  </div>
+  <script src="projet formation.js"></script>
+</body>
+</html>
